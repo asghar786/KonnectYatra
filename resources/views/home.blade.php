@@ -674,7 +674,7 @@ h4.destination {
 					<div class="gwp-modal">
 						<div class="gwp-head">
 							<button type="button" class="gwp-close js-gwp-close" aria-label="Close">&times;</button>
-							<h4 id="gwpTitle"><i class="fa fa-map-marker-alt"></i> Find Your Nearest Gurdwara Sahib</h4>
+							<h4 id="gwpTitle"><i class="fa fa-map-marker-alt"></i> Please Enter Your Details</h4>
 							<p>Share your details and we'll help connect you to your nearest Gurdwara Sahib and upcoming Yatra updates.</p>
 						</div>
 						<div class="gwp-body">
