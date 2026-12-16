@@ -20,6 +20,9 @@ Format:
   `currentuser() === 'admin'` exactly. Two junk signups, `adminxp@gmail.com` and
   `adminexp@gmail.com`, carry `role = '1'` and are locked out by that same check; the user was
   told about them 2026-08-21 and has not asked for them to be removed.
+  **Forgotten admin password:** `/admin_login` has no reset link. On live, set it from cPanel →
+  Terminal with `php artisan tinker` (`Hash::make` on the `role = 'admin'` user). Never write the
+  password into the repo.
 - **Travels with the group as Chief Organizer.** On the Gurpurab November 2026 trip he is Yatri
   **#20** (season 8) and his Yatri ID carries the title "Chief Organizer" (`yatri_ids.role`). He
   appears on the hotel check-in lists too (Room 9 with Parminder Singh in the office's Excel).
