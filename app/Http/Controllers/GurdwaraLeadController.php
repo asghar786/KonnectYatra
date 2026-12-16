@@ -26,7 +26,7 @@ class GurdwaraLeadController extends Controller
             'state'         => ['required', 'string', 'max:255'],
             'zip_code'      => ['required', 'string', 'max:20'],
             'yatri_count'   => ['required', 'integer', 'min:1', 'max:999'],
-            'near_gurdwara' => ['required', 'string', 'max:255'],
+            'near_gurdwara' => ['nullable', 'string', 'max:255'],
             'heard_from'    => ['required', 'string', 'in:Facebook,Friends,Gurdwara Sahib,Others'],
         ], [], [
             // Errors surface in the popup's banner, so keep the wording human.
@@ -37,6 +37,9 @@ class GurdwaraLeadController extends Controller
             'near_gurdwara' => 'nearest Gurdwara Sahib',
             'heard_from'    => 'how you knew about Konnect Yatra USA',
         ]);
+
+        // The popup no longer asks for this; the column is NOT NULL.
+        $validated['near_gurdwara'] = $validated['near_gurdwara'] ?? '';
 
         $lead = GurdwaraLead::create($validated);
 

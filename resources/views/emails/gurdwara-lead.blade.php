@@ -19,7 +19,7 @@
                 <tr><td style="padding:8px 0; color:#5a6273;">State</td><td style="padding:8px 0;">{{ $d['state'] }}</td></tr>
                 <tr><td style="padding:8px 0; color:#5a6273;">Zip Code</td><td style="padding:8px 0;">{{ $d['zip_code'] }}</td></tr>
                 <tr><td style="padding:8px 0; color:#5a6273;">Yatris Interested</td><td style="padding:8px 0; font-weight:bold;">{{ $d['yatri_count'] ?? '—' }}</td></tr>
-                <tr><td style="padding:8px 0; color:#5a6273;">Nearest Gurdwara Sahib</td><td style="padding:8px 0; font-weight:bold;">{{ $d['near_gurdwara'] }}</td></tr>
+                <tr><td style="padding:8px 0; color:#5a6273;">Nearest Gurdwara Sahib</td><td style="padding:8px 0; font-weight:bold;">{{ !empty($d['near_gurdwara']) ? $d['near_gurdwara'] : '—' }}</td></tr>
                 <tr><td style="padding:8px 0; color:#5a6273;">How they heard about us</td><td style="padding:8px 0;">{{ $d['heard_from'] ?? '—' }}</td></tr>
             </table>
 

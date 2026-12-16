@@ -85,7 +85,7 @@
                             </td>
                             <td><span class="gl-addr">{{ $lead->city }}, {{ $lead->state }}<small>Zip {{ $lead->zip_code }}</small></span></td>
                             <td class="tc">@if($lead->yatri_count)<span class="gl-count">{{ $lead->yatri_count }}</span>@else <span class="gl-sub">—</span> @endif</td>
-                            <td><span class="gl-gurdwara">{{ $lead->near_gurdwara }}</span></td>
+                            <td><span class="gl-gurdwara">{{ $lead->near_gurdwara ?: '—' }}</span></td>
                             <td>@if($lead->heard_from)<span class="gl-badge">{{ $lead->heard_from }}</span>@else <span class="gl-sub">—</span> @endif</td>
                             <td><span class="gl-sub">{{ optional($lead->created_at)->format('d M Y, h:i A') ?: '—' }}</span></td>
                             <td class="tc">

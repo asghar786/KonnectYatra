@@ -721,13 +721,9 @@ h4.destination {
 											<input type="text" id="gwp_zip" name="zip_code" required>
 										</div>
 									</div>
-									<div class="gwp-field">
+									<div class="gwp-field gwp-field--full">
 										<label for="gwp_yatri_count">Number of Yatri Interested</label>
 										<input type="number" id="gwp_yatri_count" name="yatri_count" min="1" max="999" step="1" required>
-									</div>
-									<div class="gwp-field">
-										<label for="gwp_gurdwara">Name of Near Gurdwara Sahib</label>
-										<input type="text" id="gwp_gurdwara" name="near_gurdwara" required>
 									</div>
 									<div class="gwp-field gwp-field--full">
 										<label>How did you know about Konnect Yatra USA?</label>
@@ -810,7 +806,6 @@ h4.destination {
 								state: form.state.value.trim(),
 								zip_code: form.zip_code.value.trim(),
 								yatri_count: form.yatri_count.value.trim(),
-								near_gurdwara: form.near_gurdwara.value.trim(),
 								heard_from: heard ? heard.value : ''
 							};
 
